@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الخطة التسويقية الشاملة - Ryfaq Agency - Sheepreef</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <style>
+        :root {
+            --bg-dark: #0d1a0d;
+            --accent-green: #4ade80;
+            --card-bg: #162616;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: var(--bg-dark);
+            color: #e2e8f0;
+        }
+        
+        .watermark {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            z-index: 9999;
+            opacity: 0.3;
+            transition: opacity 0.3s ease;
+            width: 80px;
+            height: auto;
+            cursor: pointer;
+        }
+        .watermark:hover {
+            opacity: 1;
+        }
+
+        .chart-container {
+            position: relative;
+            width: 100%;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px; 
+        }
+
+        .stat-card {
+            background-color: var(--card-bg);
+            border: 1px solid rgba(74, 222, 128, 0.1);
+            transition: all 0.3s ease;
+        }
+        .stat-card:hover {
+            border-color: var(--accent-green);
+            transform: translateY(-5px);
+            box-shadow: 0 0 15px rgba(74, 222, 128, 0.1);
+        }
+
+        .text-gradient {
+            background: linear-gradient(to left, #4ade80, #facc15);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .section-divider {
+            height: 2px;
+            background: linear-gradient(to left, transparent, var(--accent-green), transparent);
+            margin: 3rem 0;
+            opacity: 0.2;
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.9s cubic-bezier(0.17, 0.55, 0.55, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .reveal-delay-1 { transition-delay: 0.1s; }
+        .reveal-delay-2 { transition-delay: 0.2s; }
+        .reveal-delay-3 { transition-delay: 0.3s; }
+        .reveal-delay-4 { transition-delay: 0.4s; }
+
+        .pulse-green {
+            animation: pulse-green 2s infinite;
+        }
+        @keyframes pulse-green {
+            0% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.4); }
+            70% { box-shadow: 0 0 0 10px rgba(74, 222, 128, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0); }
+        }
+    </style>
+</head>
+<body class="antialiased overflow-x-hidden">
+
+    <a href="https://ryfaq.sa/" target="_blank" class="watermark">
+        <img src="https://i.ibb.co/9HBwnZ0m/file.jpg" alt="Ryfaq Watermark" class="rounded-full shadow-lg border border-green-500/50 pulse-green">
+    </a>
+
+    <header class="relative py-16 border-b border-green-900/30 overflow-hidden reveal active">
+        <div class="absolute top-0 right-0 w-64 h-64 bg-green-500/5 rounded-full blur-3xl"></div>
+        <div class="container mx-auto px-4 relative z-10 text-center">
+            <div class="mb-6">
+                <img src="https://i.ibb.co/9HBwnZ0m/file.jpg" alt="Ryfaq Agency Logo" class="mx-auto w-24 h-24 rounded-full border-2 border-green-400 p-1 shadow-glow mb-4">
+                <span class="text-green-400 font-bold tracking-widest text-sm uppercase">Marketing Strategy 2026</span>
+            </div>
+            
+            <h1 class="text-4xl md:text-6xl font-black mb-4">الخطة التسويقية الشاملة لـ <span class="text-gradient">Sheepreef</span></h1>
+            <p class="text-gray-400 text-lg md:text-xl font-medium ltr">SEO – Social Media – Advertising Campaigns</p>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-12 space-y-16">
+
+        <section id="goal" class="text-center max-w-4xl mx-auto reveal">
+            <div class="inline-block p-1 bg-green-500/20 rounded-full mb-6">
+                <div class="px-6 py-2 bg-green-500/10 rounded-full text-green-400 font-bold uppercase tracking-wider text-xs">أولًا: الهدف العام من الخطة</div>
+            </div>
+            <h2 class="text-3xl font-bold mb-6">تعزيز الوعي بالعلامة التجارية وبناء الثقة</h2>
+            <div class="stat-card p-8 rounded-3xl bg-gradient-to-br from-green-900/10 to-transparent">
+                <p class="text-gray-300 text-lg leading-relaxed">
+                    تهدف هذه الخطة إلى تعزيز الوعي بالعلامة التجارية لموقع <strong>Sheepreef</strong>، وزيادة عدد الزوار المؤهلين، وتحسين معدلات التحويل والمبيعات، بالإضافة إلى بناء صورة ذهنية قوية قائمة على الجودة والثقة في مجال بيع اللحوم والدواجن الطازجة داخل السوق السعودي.
+                </p>
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <section id="seo" class="reveal">
+            <div class="flex items-center gap-4 mb-10">
+                <div class="h-12 w-1.5 bg-green-500 rounded-full"></div>
+                <div>
+                    <h2 class="text-3xl font-bold">ثانيًا: استراتيجية تحسين محركات البحث (SEO)</h2>
+                    <p class="text-gray-500">الظهور العضوي والسيطرة على الكلمات المفتاحية</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <div class="lg:col-span-1 stat-card p-8 rounded-3xl border-l-4 border-yellow-500 reveal reveal-delay-1">
+                    <h3 class="text-xl font-bold mb-6 text-yellow-500">الكلمات المفتاحية المستهدفة</h3>
+                    <ul class="space-y-4">
+                        <li class="flex justify-between items-center bg-black/30 p-3 rounded-xl border border-white/5">
+                            <span>لحوم طازجة بلدي</span>
+                            <span class="text-xs bg-yellow-500/20 text-yellow-500 px-2 py-1 rounded">رئيسية</span>
+                        </li>
+                        <li class="flex justify-between items-center bg-black/30 p-3 rounded-xl border border-white/5">
+                            <span>ذبائح أغنام طازجة</span>
+                            <span class="text-xs bg-yellow-500/20 text-yellow-500 px-2 py-1 rounded">رئيسية</span>
+                        </li>
+                        <li class="flex justify-between items-center bg-black/30 p-3 rounded-xl border border-white/5">
+                            <span>دجاج بلدي عضوي</span>
+                            <span class="text-xs bg-blue-500/20 text-blue-400 px-2 py-1 rounded">فرعية</span>
+                        </li>
+                        <li class="flex justify-between items-center bg-black/30 p-3 rounded-xl border border-white/5">
+                            <span>أفضل لحوم في السعودية</span>
+                            <span class="text-xs bg-green-500/20 text-green-400 px-2 py-1 rounded">بحثية</span>
+                        </li>
+                        <li class="flex justify-between items-center bg-black/30 p-3 rounded-xl border border-white/5">
+                            <span>شراء ذبائح أونلاين</span>
+                            <span class="text-xs bg-green-500/20 text-green-400 px-2 py-1 rounded">تحويل</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="lg:col-span-2 stat-card p-8 rounded-3xl reveal reveal-delay-2">
+                    <h3 class="text-xl font-bold mb-6 text-center">توزيع تركيز سيو الموقع (On-Page Focus)</h3>
+                    <div class="chart-container">
+                        <canvas id="seoFocusChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-8">
+                <div class="p-6 bg-white/5 rounded-2xl border border-white/5 reveal reveal-delay-1">
+                    <span class="text-2xl mb-2 block">📝</span>
+                    <h4 class="font-bold text-green-400 mb-2">تحسين الصفحات الرئيسية</h4>
+                    <p class="text-xs text-gray-500">عناوين جذابة (Title Tags)، أوصاف تحفيزية، وتنظيم H1-H3.</p>
+                </div>
+                <div class="p-6 bg-white/5 rounded-2xl border border-white/5 reveal reveal-delay-2">
+                    <span class="text-2xl mb-2 block">📦</span>
+                    <h4 class="font-bold text-green-400 mb-2">تحسين صفحات المنتجات</h4>
+                    <p class="text-xs text-gray-500">وصف احترافي، صور عالية الجودة مع Alt Text للسيو.</p>
+                </div>
+                <div class="p-6 bg-white/5 rounded-2xl border border-white/5 reveal reveal-delay-3">
+                    <span class="text-2xl mb-2 block">💡</span>
+                    <h4 class="font-bold text-green-400 mb-2">استراتيجية المحتوى</h4>
+                    <p class="text-xs text-gray-500">مدونة تثقيفية حول طرق التخزين واختيار الذبائح المناسبة.</p>
+                </div>
+                <div class="p-6 bg-white/5 rounded-2xl border border-white/5 reveal reveal-delay-4">
+                    <span class="text-2xl mb-2 block">🚀</span>
+                    <h4 class="font-bold text-green-400 mb-2">الأداء والسرعة</h4>
+                    <p class="text-xs text-gray-500">ضغط الصور، تحسين الكاش، وضمان استضافة سريعة.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <section id="social" class="reveal">
+            <div class="flex items-center gap-4 mb-10">
+                <div class="h-12 w-1.5 bg-pink-500 rounded-full"></div>
+                <div>
+                    <h2 class="text-3xl font-bold">ثالثًا: استراتيجية التسويق عبر وسائل التواصل الاجتماعي</h2>
+                    <p class="text-gray-500">بناء التفاعل والارتباط العاطفي مع العميل</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+                <div class="stat-card p-8 rounded-3xl relative overflow-hidden reveal reveal-delay-1">
+                    <div class="absolute -top-10 -left-10 text-9xl opacity-5">📅</div>
+                    <h3 class="text-xl font-bold mb-6 text-pink-400">خطة النشر الأسبوعية</h3>
+                    <div class="grid grid-cols-3 gap-4 text-center">
+                        <div class="bg-pink-500/10 p-4 rounded-2xl border border-pink-500/20">
+                            <span class="block text-3xl font-black text-pink-500">3</span>
+                            <span class="text-xs text-gray-400">منشورات ثابتة</span>
+                        </div>
+                        <div class="bg-purple-500/10 p-4 rounded-2xl border border-purple-500/20">
+                            <span class="block text-3xl font-black text-purple-500">3</span>
+                            <span class="text-xs text-gray-400">مقاطع Reels</span>
+                        </div>
+                        <div class="bg-blue-500/10 p-4 rounded-2xl border border-blue-500/20">
+                            <span class="block text-3xl font-black text-blue-500">4</span>
+                            <span class="text-xs text-gray-400">Stories يومية</span>
+                        </div>
+                    </div>
+                    <div class="mt-8 space-y-4">
+                        <div class="flex items-center gap-3">
+                            <span class="w-2 h-2 bg-pink-500 rounded-full"></span>
+                            <p class="text-sm text-gray-400">منصات الاستهداف: Instagram, Facebook, TikTok.</p>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <span class="w-2 h-2 bg-pink-500 rounded-full"></span>
+                            <p class="text-sm text-gray-400">التركيز على: عرض المنتجات، خلف الكواليس، محتوى توعوي وتفاعلي.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stat-card p-8 rounded-3xl reveal reveal-delay-2">
+                    <h3 class="text-xl font-bold mb-6 text-center">مزيج المحتوى المقترح (Content Mix)</h3>
+                    <div class="chart-container h-64">
+                        <canvas id="socialContentChart"></canvas>
+                    </div>
+                    <div class="mt-4 p-4 bg-green-900/10 rounded-xl border border-green-500/20 text-center">
+                        <p class="text-sm font-bold text-green-400">الدعوة للإجراء (CTA): "اطلب الآن عبر الموقع"</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="ads" class="bg-green-900/5 border border-green-400/10 rounded-3xl p-8 md:p-12 reveal">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-black mb-2 uppercase tracking-widest text-gradient">رابعًا: استراتيجية الحملات الإعلانية</h2>
+                <p class="text-gray-500">أهداف ذكية تركز على التحويل دون التقيد بميزانية محددة</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="stat-card p-8 rounded-2xl border-t-4 border-blue-500 reveal reveal-delay-1">
+                    <h4 class="text-xl font-bold mb-4 flex items-center gap-2">
+                        <span class="text-2xl">📢</span> 1. حملات الوعي
+                    </h4>
+                    <p class="text-sm text-gray-400 leading-relaxed">
+                        استهداف المهتمين باللحوم الطازجة داخل السعودية والتركيز على قوة العلامة التجارية وجودة المنتج لترسيخ الاسم في الذهن.
+                    </p>
+                </div>
+
+                <div class="stat-card p-8 rounded-2xl border-t-4 border-orange-500 reveal reveal-delay-2">
+                    <h4 class="text-xl font-bold mb-4 flex items-center gap-2">
+                        <span class="text-2xl">🔄</span> 2. إعادة الاستهداف
+                    </h4>
+                    <p class="text-sm text-gray-400 leading-relaxed">
+                        استهداف الزوار الذين لم يشتروا، وعرض المنتجات التي تصفحوها مسبقاً لتحفيزهم على اتخاذ قرار الشراء النهائي.
+                    </p>
+                </div>
+
+                <div class="stat-card p-8 rounded-2xl border-t-4 border-green-500 reveal reveal-delay-3">
+                    <h4 class="text-xl font-bold mb-4 flex items-center gap-2">
+                        <span class="text-2xl">💰</span> 3. حملات التحويل
+                    </h4>
+                    <p class="text-sm text-gray-400 leading-relaxed">
+                        التركيز على دفع المستخدم لاتخاذ إجراء مباشر مثل إتمام طلب عبر الموقع أو إرسال رسالة استفسار شراء.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="grid grid-cols-1 lg:grid-cols-2 gap-12 reveal">
+            <div class="stat-card p-8 rounded-3xl reveal reveal-delay-1">
+                <h3 class="text-2xl font-bold mb-8 border-b border-white/5 pb-4">خامسًا: قياس الأداء (KPIs)</h3>
+                <div class="space-y-6">
+                    <div class="flex items-center justify-between">
+                        <span class="text-gray-400">زيارات الموقع</span>
+                        <div class="h-2 w-32 bg-green-500/20 rounded-full overflow-hidden"><div class="h-full bg-green-500 w-full transition-all duration-1000"></div></div>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <span class="text-gray-400">معدل التحويل (Conversion)</span>
+                        <div class="h-2 w-32 bg-green-500/20 rounded-full overflow-hidden"><div class="h-full bg-green-500 w-3/4 transition-all duration-1000 delay-300"></div></div>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <span class="text-gray-400">تفاعل السوشيال ميديا</span>
+                        <div class="h-2 w-32 bg-green-500/20 rounded-full overflow-hidden"><div class="h-full bg-green-500 w-1/2 transition-all duration-1000 delay-500"></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stat-card p-8 rounded-3xl reveal reveal-delay-2">
+                <h3 class="text-2xl font-bold mb-8 border-b border-white/5 pb-4">سادسًا: أفكار داعمة للبيع</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="p-4 bg-black/40 rounded-xl border border-white/5 reveal reveal-delay-1">
+                        <span class="text-green-400 font-bold block mb-1">عروض موسمية</span>
+                        <p class="text-xs text-gray-500">مرتبطة بالمناسبات والأعياد.</p>
+                    </div>
+                    <div class="p-4 bg-black/40 rounded-xl border border-white/5 reveal reveal-delay-2">
+                        <span class="text-green-400 font-bold block mb-1">باقات Bundles</span>
+                        <p class="text-xs text-gray-500">منتجات مجمعة بسعر مخفض.</p>
+                    </div>
+                    <div class="p-4 bg-black/40 rounded-xl border border-white/5 reveal reveal-delay-3">
+                        <span class="text-green-400 font-bold block mb-1">طلبات متعددة</span>
+                        <p class="text-xs text-gray-500">خصومات خاصة للكميات الكبيرة.</p>
+                    </div>
+                    <div class="p-4 bg-black/40 rounded-xl border border-white/5 reveal reveal-delay-4">
+                        <span class="text-green-400 font-bold block mb-1">ولاء العملاء</span>
+                        <p class="text-xs text-gray-500">نقاط ومكافآت للمشترين الدائمين.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="text-center py-10 bg-gradient-to-t from-green-500/5 to-transparent rounded-3xl reveal">
+            <h3 class="text-2xl font-bold mb-4">الخلاصة الاستراتيجية</h3>
+            <p class="text-gray-400 max-w-2xl mx-auto leading-relaxed">
+                تعتمد هذه الخطة على ثلاث ركائز: <strong>تحسين محركات البحث</strong> لزيادة الزيارات العضوية، <strong>إدارة احترافية للسوشيال ميديا</strong> لبناء الوعي، و<strong>حملات إعلانية ذكية</strong> تركز على المبيعات.
+            </p>
+        </section>
+
+    </main>
+
+    <footer class="bg-black/50 py-16 border-t border-green-900/20 text-center relative reveal">
+        <div class="container mx-auto px-4">
+            <img src="https://i.ibb.co/9HBwnZ0m/file.jpg" alt="Ryfaq Logo Footer" class="w-16 h-16 rounded-full mx-auto mb-6 opacity-80">
+            <div class="mb-4">
+                <a href="https://ryfaq.sa/" target="_blank" class="text-green-400 hover:text-white transition text-lg font-bold">www.ryfaq.sa</a>
+            </div>
+            <p class="text-gray-500 text-sm mb-8">نعمل معكم لبناء علامة تجارية قوية وتحقيق نمو مستدام.</p>
+            <div class="pt-8 border-t border-white/5">
+                <p class="text-gray-400 text-sm">جميع الحقوق محفوظة لدى <span class="text-green-400 font-bold underline">Ryfaq agency</span> &copy;</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            Chart.defaults.color = '#94a3b8';
+            Chart.defaults.font.family = 'Cairo';
+
+            const observerOptions = {
+                root: null,
+                threshold: 0.1,
+                rootMargin: "0px"
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.reveal').forEach(el => {
+                observer.observe(el);
+            });
+
+            function wrapLabel(str, maxLen = 16) {
+                if (str.length <= maxLen) return str;
+                const words = str.split(' ');
+                const lines = [];
+                let currentLine = words[0];
+                for (let i = 1; i < words.length; i++) {
+                    if (currentLine.length + 1 + words[i].length <= maxLen) {
+                        currentLine += ' ' + words[i];
+                    } else {
+                        lines.push(currentLine);
+                        currentLine = words[i];
+                    }
+                }
+                lines.push(currentLine);
+                return lines;
+            }
+
+            const commonTooltip = {
+                callbacks: {
+                    title: function(items) {
+                        const label = items[0].chart.data.labels[items[0].dataIndex];
+                        return Array.isArray(label) ? label.join(' ') : label;
+                    }
+                }
+            };
+
+            const seoCanvas = document.getElementById('seoFocusChart');
+            if (seoCanvas) {
+                new Chart(seoCanvas.getContext('2d'), {
+                    type: 'radar',
+                    data: {
+                        labels: ['الكلمات المفتاحية', 'المحتوى (المدونة)', 'السرعة التقنية', 'سيو المنتجات', 'الروابط (Backlinks)'].map(l => wrapLabel(l)),
+                        datasets: [{
+                            label: 'نسبة التركيز الاستراتيجي',
+                            data: [90, 85, 80, 95, 70],
+                            backgroundColor: 'rgba(74, 222, 128, 0.2)',
+                            borderColor: '#4ade80',
+                            pointBackgroundColor: '#4ade80'
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        scales: {
+                            r: {
+                                grid: { color: 'rgba(255,255,255,0.05)' },
+                                angleLines: { color: 'rgba(255,255,255,0.1)' },
+                                pointLabels: { font: { size: 12 } },
+                                ticks: { display: false }
+                            }
+                        },
+                        plugins: { tooltip: commonTooltip }
+                    }
+                });
+            }
+
+            const socialCanvas = document.getElementById('socialContentChart');
+            if (socialCanvas) {
+                new Chart(socialCanvas.getContext('2d'), {
+                    type: 'doughnut',
+                    data: {
+                        labels: ['عرض المنتجات', 'خلف الكواليس', 'محتوى توعوي', 'تفاعل ومسابقات'].map(l => wrapLabel(l)),
+                        datasets: [{
+                            data: [40, 20, 25, 15],
+                            backgroundColor: ['#f472b6', '#a855f7', '#3b82f6', '#4ade80'],
+                            borderWidth: 0
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: {
+                            legend: { position: 'right' },
+                            tooltip: commonTooltip
+                        }
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
